@@ -1,0 +1,82 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [active]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - navigation [ref=e7]:
+            - button "previous" [disabled] [ref=e8]:
+              - img "previous" [ref=e9]
+            - generic [ref=e11]:
+              - generic [ref=e12]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e13]:
+              - img "next" [ref=e14]
+          - img
+        - generic [ref=e16]:
+          - generic [ref=e17]:
+            - img [ref=e18]
+            - generic "Latest available version is detected (16.1.6)." [ref=e20]: Next.js 16.1.6
+            - generic [ref=e21]: Turbopack
+          - img
+      - generic [ref=e22]:
+        - dialog "Runtime Error" [ref=e23]:
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - generic [ref=e30]: Runtime Error
+              - generic [ref=e31]:
+                - button "Copy Error Info" [ref=e32] [cursor=pointer]:
+                  - img [ref=e33]
+                - link "Go to related documentation" [ref=e35] [cursor=pointer]:
+                  - /url: https://nextjs.org/docs/messages/missing-root-layout-tags
+                  - img [ref=e36]
+                - button "Attach Node.js inspector" [ref=e38] [cursor=pointer]:
+                  - img [ref=e39]
+            - generic [ref=e48]:
+              - text: Missing <html> and <body> tags in the root layout. Read more at
+              - link "https://nextjs.org/docs/messages/missing-root-layout-tags" [ref=e49] [cursor=pointer]:
+                - /url: https://nextjs.org/docs/messages/missing-root-layout-tags
+          - generic [ref=e50]: "1"
+          - generic [ref=e51]: "2"
+        - contentinfo [ref=e52]:
+          - region "Error feedback" [ref=e53]:
+            - paragraph [ref=e54]:
+              - link "Was this helpful?" [ref=e55] [cursor=pointer]:
+                - /url: https://nextjs.org/telemetry#error-feedback
+            - button "Mark as helpful" [ref=e56] [cursor=pointer]:
+              - img [ref=e57]
+            - button "Mark as not helpful" [ref=e60] [cursor=pointer]:
+              - img [ref=e61]
+    - generic [ref=e67] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=e68]:
+        - img [ref=e69]
+      - generic [ref=e72]:
+        - button "Open issues overlay" [ref=e73]:
+          - generic [ref=e74]:
+            - generic [ref=e75]: "0"
+            - generic [ref=e76]: "1"
+          - generic [ref=e77]: Issue
+        - button "Collapse issues badge" [ref=e78]:
+          - img [ref=e79]
+  - main [ref=e81]:
+    - generic [ref=e82]:
+      - generic [ref=e83]:
+        - heading "專注力訓練遊戲" [level=1] [ref=e84]
+        - paragraph [ref=e85]: 請選擇您的身份以開始訓練
+      - generic [ref=e86]:
+        - button "學齡前兒童 簡單有趣的專注力小遊戲，適合家長陪同" [ref=e87]:
+          - img [ref=e89]
+          - heading "學齡前兒童" [level=2] [ref=e92]
+          - paragraph [ref=e93]: 簡單有趣的專注力小遊戲，適合家長陪同
+        - button "學生與上班族 提升工作學習效率的快節奏挑戰" [ref=e94]:
+          - img [ref=e96]
+          - heading "學生與上班族" [level=2] [ref=e99]
+          - paragraph [ref=e100]: 提升工作學習效率的快節奏挑戰
+        - button "高齡者 大字體高對比，預防認知老化的腦力運動" [ref=e101]:
+          - img [ref=e103]
+          - heading "高齡者" [level=2] [ref=e105]
+          - paragraph [ref=e106]: 大字體高對比，預防認知老化的腦力運動
+  - alert [ref=e107]
+```
